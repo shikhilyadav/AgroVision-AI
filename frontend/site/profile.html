@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profile | Kisan Vision</title>
+
+    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet" href="kv-global-theme.css">
+</head>
+
+<body>
+
+    <header class="kv-header">
+        <div class="kv-container kv-navbar">
+
+            <a class="kv-brand" href="windows.html">
+                <span class="kv-brand-mark">🌿</span>
+
+                <span class="kv-brand-text">
+                    <span class="kv-brand-main">Kisan</span>
+                    <span class="kv-brand-accent">Vision</span>
+                </span>
+            </a>
+
+            <button class="kv-menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="kv-nav" id="mainNav">
+                <ul class="kv-nav-list">
+
+                    <li>
+                        <a class="kv-pill" href="windows.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a class="kv-pill" href="howitwork.html">How It Works</a>
+                    </li>
+
+                    <li>
+                        <a class="kv-pill" href="detectdisease.html">Detect Disease</a>
+                    </li>
+
+                    <li>
+                        <a class="kv-pill" href="farmingguide.html">Farming Guide</a>
+                    </li>
+
+                    <li>
+                        <a class="kv-pill" href="blog.html">Blog</a>
+                    </li>
+
+                    <li>
+                        <a class="kv-pill" href="contact.html">Contact</a>
+                    </li>
+
+                    <li>
+                        <button
+                            class="kv-pill kv-lang"
+                            id="languageButton"
+                            type="button"
+                        >
+                            English⌄
+                        </button>
+
+                        <select id="language" class="language-hidden">
+                            <option value="en">English</option>
+                            <option value="hi">Hindi</option>
+                            <option value="mr">Marathi</option>
+                            <option value="pa">Punjabi</option>
+                            <option value="gu">Gujarati</option>
+                        </select>
+                    </li>
+
+                    <li>
+                        <a class="kv-pill kv-login" href="login.html">
+                            Logout →
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main class="profile-main">
+
+        <section class="profile-hero">
+
+            <div class="profile-shell">
+
+                <div class="profile-intro">
+                    <span class="profile-eyebrow">KISAN VISION PROFILE</span>
+
+                    <h1>
+                        My <span>Profile</span>
+                    </h1>
+
+                    <p>
+                        Manage your personal information and farm details in one place.
+                    </p>
+                </div>
+
+
+                <div class="profile-layout">
+
+                    <aside class="profile-card profile-summary">
+
+                        <div class="avatar" id="avatar">
+                            KV
+                        </div>
+
+                        <h2 id="displayName">
+                            Kisan Farmer
+                        </h2>
+
+                        <p id="displayEmail">
+                            sahil@example.com
+                        </p>
+
+
+                        <div class="summary-line">
+                            <span>🌱</span>
+
+                            <div>
+                                <small>Current Crop</small>
+                                <strong id="summaryCrop">
+                                    Not added
+                                </strong>
+                            </div>
+                        </div>
+
+
+                        <div class="summary-line">
+                            <span>📍</span>
+
+                            <div>
+                                <small>Location</small>
+                                <strong id="summaryLocation">
+                                    Not added
+                                </strong>
+                            </div>
+                        </div>
+
+
+                        <div class="summary-line">
+                            <span>🌾</span>
+
+                            <div>
+                                <small>Farm Size</small>
+                                <strong id="summaryFarm">
+                                    Not added
+                                </strong>
+                            </div>
+                        </div>
+
+
+                        <div class="summary-line">
+                            <span>💧</span>
+
+                            <div>
+                                <small>Water Source</small>
+                                <strong id="summaryWater">
+                                    Not added
+                                </strong>
+                            </div>
+                        </div>
+
+                    </aside>
+
+                    <form class="profile-card profile-form" id="profileForm">
+
+                        <div class="form-heading">
+
+                            <div>
+                                <span class="section-label">
+                                    PERSONAL INFORMATION
+                                </span>
+
+                                <h2>
+                                    Personal Details
+                                </h2>
+                            </div>
+
+                            <button
+                                type="button"
+                                class="edit-button"
+                                id="editButton"
+                            >
+                                Edit Profile
+                            </button>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="field">
+                                <label>Full Name</label>
+
+                                <input
+                                    id="fullName"
+                                    type="text"
+                                    placeholder="Enter your full name"
+                                    disabled
+                                >
+                            </div>
+
+
+                            <div class="field">
+                                <label>Email Address</label>
+                                <input
+                                    id="email"
+                                    type="email"
+                                    placeholder="Enter your email"
+                                    disabled
+                                >
+                            </div>
+
+
+                            <div class="field">
+                                <label>Phone Number</label>
+                                <input
+                                    id="phone"
+                                    type="tel"
+                                    placeholder="Enter your phone number"
+                                    disabled
+                                >
+                            </div>
+
+                            <div class="field">
+                                <label>State</label>
+
+                                <input
+                                    id="state"
+                                    type="text"
+                                    placeholder="Enter your state"
+                                    disabled
+                                >
+                            </div>
+
+                            <div class="field">
+                                <label>District</label>
+
+                                <input
+                                    id="district"
+                                    type="text"
+                                    placeholder="Enter your district"
+                                    disabled
+                                >
+                            </div>
+
+                        </div>
+
+                        <div class="form-divider"></div>
+
+
+                        <div class="form-heading farm-heading">
+
+                            <div>
+                                <span class="section-label">
+                                    FARM INFORMATION
+                                </span>
+
+                                <h2>
+                                    Farm Details
+                                </h2>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-grid">
+
+                            <div class="field">
+                                <label>Farm Location</label>
+
+                                <input
+                                    id="farmLocation"
+                                    type="text"
+                                    placeholder="Village / Farm location"
+                                    disabled
+                                >
+                            </div>
+
+
+                            <div class="field">
+                                <label>Farm Size</label>
+
+                                <div class="input-suffix">
+
+                                    <input
+                                        id="farmSize"
+                                        type="number"
+                                        min="0"
+                                        step="0.01"
+                                        placeholder="e.g. 5"
+                                        disabled
+                                    >
+
+                                    <span>acres</span>
+
+                                </div>
+                            </div>
+
+
+                            <div class="field">
+                                <label>Soil Type</label>
+
+                                <select id="soilType" disabled>
+                                    <option value="">
+                                        Select soil type
+                                    </option>
+
+                                    <option>Loamy</option>
+                                    <option>Clay</option>
+                                    <option>Sandy</option>
+                                    <option>Black Soil</option>
+                                    <option>Red Soil</option>
+                                    <option>Alluvial</option>
+                                </select>
+                            </div>
+
+
+                            <div class="field">
+                                <label>Water Source</label>
+
+                                <select id="waterSource" disabled>
+                                    <option value="">
+                                        Select water source
+                                    </option>
+
+                                    <option>Rainwater</option>
+                                    <option>Tube Well</option>
+                                    <option>Canal</option>
+                                    <option>River</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+
+
+                            <div class="field">
+                                <label>Current Crop</label>
+
+                                <input
+                                    id="currentCrop"
+                                    type="text"
+                                    placeholder="e.g. Wheat"
+                                    disabled
+                                >
+                            </div>
+
+
+                            <div class="field">
+                                <label>Crop History</label>
+
+                                <input
+                                    id="cropHistory"
+                                    type="text"
+                                    placeholder="e.g. Wheat, Rice, Maize"
+                                    disabled
+                                >
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-actions">
+
+                            <button
+                                type="button"
+                                class="button-secondary"
+                                id="cancelButton"
+                            >
+                                Cancel
+                            </button>
+
+                            <button
+                                type="submit"
+                                class="button-primary"
+                            >
+                                Save Changes →
+                            </button>
+
+                        </div>
+
+
+                        <p class="save-message" id="saveMessage"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="profile-footer">
+
+        <div class="profile-footer-inner">
+
+            <span>
+                © 2026 Kisan Vision. All rights reserved.
+            </span>
+
+            <span>
+                Smart farming, naturally.
+            </span>
+
+        </div>
+
+    </footer>
+
+    <button
+        class="kv-chatbot"
+        id="kvChatbotBtn"
+        type="button"
+        aria-label="Open chatbot"
+    >
+        💬
+    </button>
+    <script src="profile.js"></script>
+    <script src="language.js"></script>
+
+</body>
+</html>
